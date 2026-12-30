@@ -22,19 +22,20 @@
 </p>
 
 <p align="center">
-  <a href="docs/zh-CN/install.md">Install guide (ZH)</a> ·
-  <a href="docs/zh-CN/restore-android.md">Restore stock Android (ZH, no 9008)</a> ·
-  <a href="docs/zh-CN/benchmarks.md">Benchmarks</a> ·
+  <a href="docs/en/install.md">Install guide</a> ·
+  <a href="docs/en/build-and-install.md">Build &amp; install walkthrough</a> ·
+  <a href="docs/en/restore-android.md">Restore stock Android (no 9008)</a> ·
+  <a href="docs/en/benchmarks.md">Benchmarks</a> ·
   <a href="docs/reproducible-build/PLAN.md">Reproducible build</a> ·
-  <a href="CONTRIBUTING.md">Contributing</a>
+  <a href="CONTRIBUTING.en.md">Contributing</a>
 </p>
 
 > [!IMPORTANT]
 > **Mainline native zero-translation Metal (TurnipMetal) is temporarily on hold and remains under active development.**
 
-> Building from scratch? Start with the [Build Guide](docs/BUILD-GUIDE.md).
+> Building from scratch? Start with the [Build Guide](docs/BUILD-GUIDE.md) or the step-by-step [Build & Install Walkthrough](docs/en/build-and-install.md).
 
-> Running into trouble? See the [Troubleshooting Guide (ZH)](docs/zh-CN/troubleshooting.md). Need to return to a stock single-Android partition layout without EDL/9008? See [Restore Stock Android (ZH)](docs/zh-CN/restore-android.md).
+> Running into trouble? See the [Troubleshooting Guide](docs/en/troubleshooting.md). Need to return to a stock single-Android partition layout without EDL/9008? See [Restore Stock Android](docs/en/restore-android.md).
 
 ---
 
@@ -78,7 +79,7 @@ Measured on the same Xiaomi Pad 8 Pro (Geekbench 7):
 | CPU multi-core | **8,717** | Debian `9,326` / Windows `9,000` | **93.5%** of same-device Debian (fix13 measured log) |
 | GPU Metal | **12,095** | Windows `18,800` (documentation reference) | **100% native zero-translation**; fix13 was `12,022` (11/11 subtests passed) |
 
-The historical translation-path peak was 14,387; mainline native zero-translation Metal (TurnipMetal) is temporarily on hold and remains under active development. Scores will be re-run on the final release. Methodology and per-version optimization notes are in [Benchmarks](docs/zh-CN/benchmarks.md).
+The historical translation-path peak was 14,387; mainline native zero-translation Metal (TurnipMetal) is temporarily on hold and remains under active development. Scores will be re-run on the final release. Methodology and per-version optimization notes are in [Benchmarks](docs/en/benchmarks.md).
 
 ## Hardware Support & Roadmap
 
@@ -120,7 +121,7 @@ Supported scope: Xiaomi Pad 8 Pro · stock ROM OS4.0.0 / OS4.0.5 · 120 Hz / 144
 
 ## Quick Start
 
-Full steps are in the **[Installation guide](docs/zh-CN/install.md)**. To restore the stock single-Android partition layout without EDL/9008, see **[Restore Stock Android (ZH)](docs/zh-CN/restore-android.md)**. Roughly:
+Full steps are in the **[Installation guide](docs/en/install.md)** (or the full pure-Linux **[Build & Install Walkthrough](docs/en/build-and-install.md)**). To restore the stock single-Android partition layout without EDL/9008, see **[Restore Stock Android](docs/en/restore-android.md)**. Roughly:
 
 ```bash
 bash tools/doctor.sh
@@ -214,7 +215,7 @@ fastboot boot boot-piano-macos-ram-<variant>.img
 
 ## Contributing
 
-Feedback goes to [GitHub Issues](https://github.com/mccding/Snapdragon8Elite-Hackintosh/issues) and contributions via pull requests. Every PR must pass `doctor.sh → build.sh → verify.sh`, update `inventory.json`, pass `tools/repro-check.py`, and contain no binaries or personal data; device changes need RAM-boot evidence. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Feedback goes to [GitHub Issues](https://github.com/mccding/Snapdragon8Elite-Hackintosh/issues) and contributions via pull requests. Every PR must pass `doctor.sh → build.sh → verify.sh`, update `inventory.json`, pass `tools/repro-check.py`, and contain no binaries or personal data; device changes need RAM-boot evidence. See [CONTRIBUTING.en.md](CONTRIBUTING.en.md).
 
 ## Credits
 

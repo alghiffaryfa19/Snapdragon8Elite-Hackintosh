@@ -4,9 +4,10 @@ Chinese primary, English technical headers. For developers and AI
 coding agents. This is the single end-to-end build reference:
 environment, exact upstream pins, user-supplied proprietary inputs,
 the 8-step pipeline, and the pitfalls that stop builds.
-For the Chinese step-by-step build & install walkthrough with 3-code
+For the step-by-step build & install walkthrough with 3-code
 (Serial / MLB / ROM) injection, see
-[`docs/zh-CN/build-and-install.md`](zh-CN/build-and-install.md).
+[`docs/en/build-and-install.md`](en/build-and-install.md) (English) or
+[`docs/zh-CN/build-and-install.md`](zh-CN/build-and-install.md) (Chinese).
 
 > [!IMPORTANT]
 > The cross-build components run 100% on glibc Linux (x86_64 or aarch64) with
@@ -80,7 +81,8 @@ ROM, pass `--auto-pins --profile <rom> --pins-file <verified-manifest>`.
 Set `PIANO_GPU_FW_PROFILE` and `PIANO_GPU_PINS_FILE` to the same profile and
 manifest for the kext build. Stale pins from another ROM are the classic cause
 of `FW bad` boots — see
-[`docs/zh-CN/troubleshooting.md`](zh-CN/troubleshooting.md) §1.
+[`docs/en/troubleshooting.md`](en/troubleshooting.md) §1
+([中文版](zh-CN/troubleshooting.md)).
 
 ## 4. End-to-End Build Pipeline (8 steps)
 
